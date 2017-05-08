@@ -8,6 +8,6 @@ Periodically publishes the latest exchange data with the following frames:
 2. module id
 3. json
    * timestamp
-   * value
+   * rates[]
 
 # REP
