@@ -18,3 +18,14 @@ Handles queries with the frames:
 1. operation
 2. currency code
 3. json data
+
+All queries return JSON data in a single frame.
+
+## Queries
+
+* **history**
+  Returns history for a currency.
+
+  Data:
+  * since
+
