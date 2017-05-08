@@ -19,8 +19,8 @@ reply:
 req:
 1. "pay"
 1. currency code
-2. amount (number)
-3. address (string)
+2. amount
+3. address
 
 reply:
 1. status (ok || error (eg no funds available))
