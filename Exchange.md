@@ -1,0 +1,1 @@
+An exchanges provides one `PUSH` and one `REP` socket.
