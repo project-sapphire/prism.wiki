@@ -24,6 +24,7 @@ All queries return JSON data in a single frame.
 ## Queries
 
 * **history**
+
   Returns history for a currency.
 
   Data:
