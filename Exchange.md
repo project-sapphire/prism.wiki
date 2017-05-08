@@ -1,1 +1,1 @@
-An exchanges provides one `PUSH` and one `REP` socket.
+An exchange provides one `PUSH` and one `REP` socket. These are bound on static addresses.
