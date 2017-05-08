@@ -9,7 +9,7 @@ The first frame of the request specifies the operation. Wallets have the right t
 
 ## balance
 req:
-1. "BALANCE"
+1. "balance"
 2. currency code
 
 reply:
@@ -17,7 +17,7 @@ reply:
 
 ## pay
 req:
-1. "PAY"
+1. "pay"
 1. currency code
 2. amount (number)
 3. address (string)
@@ -27,7 +27,7 @@ reply:
 
 ## receive
 req:
-1. "RECEIVE"
+1. "receive"
 2. currency code
 
 reply:
