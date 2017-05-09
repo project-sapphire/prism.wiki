@@ -27,7 +27,6 @@ Handles queries with the frames:
 
   Fields:
   1. array
-     1. currency code
-     2. array
+     1. array
         1. currency code
         2. rate
