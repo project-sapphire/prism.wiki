@@ -6,9 +6,9 @@ Periodically publishes the latest exchange data with the following frames:
 
 1. currency code
 2. module id
-3. json
-   * timestamp
-   * rates[]
+3. array
+   1. currency code
+   2. rate
 
 
 # REP
@@ -17,9 +17,7 @@ Handles queries with the frames:
 
 1. operation
 2. currency code
-3. json data
-
-All queries return JSON data in a single frame.
+3. ...
 
 ## Queries
 
@@ -27,6 +25,9 @@ All queries return JSON data in a single frame.
 
   Returns history for a currency.
 
-  Data:
-  * since
-
+  Fields:
+  1. array
+    1. currency code
+    2. array
+       1. currency code
+       2. rate
